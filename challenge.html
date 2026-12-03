@@ -37,7 +37,9 @@
     <h2>PLAY A MATE</h2>
     <p>You've been challenged!</p>
     <p>Think you can beat your mate's Oasis knowledge?</p>
-    <p>Open Mad Fer It to take on the challenge.</p>
+    <p>Play it right now, no download needed.</p>
+    <a id="play" href="/play/" style="background:#ffdd00;color:#000;font-size:20px">Play now in your browser</a>
+    <p style="margin-top:28px">Or get the full app:</p>
     <a href="https://apps.apple.com/app/id6813797384">
       Get Mad Fer It on iPhone
     </a>
@@ -45,5 +47,6 @@
       Get Mad Fer It on Android
     </a>
   </main>
+  <script>document.getElementById('play').href='/play/'+location.search;</script>
 </body>
 </html>
